@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wix Contacts Dashboard</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div><p class="eyebrow">SITE CRM</p><h1>Contacts</h1><p class="sub">Manage the people connected to your Wix site.</p></div><span id="mode" class="mode">Connecting…</span></header>
+    <section class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search name, email, company…" aria-label="Search contacts"></label><button class="primary" id="add">＋ Add contact</button></section>
+    <section class="panel"><div class="panel-head"><div><h2>All contacts</h2><p id="count">Loading contacts…</p></div><button class="quiet" id="refresh">Refresh</button></div><div id="notice" class="notice" role="status" aria-live="polite"></div><div id="list" class="contact-list"></div></section>
+    <footer>Demo dashboard · API key stays on the server</footer>
+  </main>
+  <dialog id="editor"><form id="contact-form"><div class="dialog-head"><div><p class="eyebrow">CONTACT DETAILS</p><h2 id="form-title">Add contact</h2></div><button type="button" class="icon" id="close" aria-label="Close">×</button></div><input type="hidden" id="contact-id"><input type="hidden" id="revision"><label>First name<input id="first" maxlength="100" autocomplete="given-name"></label><label>Last name<input id="last" maxlength="100" autocomplete="family-name"></label><label>Email<input id="email" type="email" maxlength="320" autocomplete="email"></label><label>Phone<input id="phone" type="tel" maxlength="50" autocomplete="tel"></label><label>Company<input id="company" maxlength="200" autocomplete="organization"></label><p class="form-error" id="form-error"></p><div class="actions"><button type="button" class="quiet" id="cancel">Cancel</button><button class="primary" id="save">Save contact</button></div></form></dialog>
+  <script src="/app.js" defer></script>
+</body>
+</html>
