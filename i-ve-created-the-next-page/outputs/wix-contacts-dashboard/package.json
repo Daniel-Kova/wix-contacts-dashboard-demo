@@ -1,8 +1,0 @@
-﻿{
-  "name": "wix-contacts-dashboard-demo",
-  "version": "1.0.0",
-  "private": true,
-  "description": "A small Wix Contacts dashboard using a server-side API key (with local demo mode).",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
